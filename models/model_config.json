@@ -1,0 +1,53 @@
+{
+    "model_name": "Tuned XGBoost Classifier with Preprocessing Pipeline",
+    "selected_threshold": 0.8500000000000001,
+    "feature_information": {
+        "input_features": [
+            "Time",
+            "V1",
+            "V2",
+            "V3",
+            "V4",
+            "V5",
+            "V6",
+            "V7",
+            "V8",
+            "V9",
+            "V10",
+            "V11",
+            "V12",
+            "V13",
+            "V14",
+            "V15",
+            "V16",
+            "V17",
+            "V18",
+            "V19",
+            "V20",
+            "V21",
+            "V22",
+            "V23",
+            "V24",
+            "V25",
+            "V26",
+            "V27",
+            "V28",
+            "Amount"
+        ],
+        "processed_feature_count": 31
+    },
+    "training_date": "2026-08-31 03:28:57",
+    "evaluation_metrics": {
+        "test_set_precision": 0.9861111111111112,
+        "test_set_recall": 0.7473684210526316,
+        "test_set_f1": 0.8502994011976048,
+        "test_set_roc_auc": 0.9762148482537123,
+        "test_set_pr_auc": 0.8137039238043547,
+        "confusion_matrix": {
+            "tp": 71,
+            "tn": 56650,
+            "fp": 1,
+            "fn": 24
+        }
+    }
+}
