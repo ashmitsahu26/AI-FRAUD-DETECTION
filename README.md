@@ -74,6 +74,16 @@ Install dependencies from `requirements.txt`:
 pip install -r requirements.txt
 ```
 
+### Dataset Setup (Optional for Training / Notebooks)
+The raw dataset is provided compressed at `data/creditcard.zip` (to stay under GitHub's 100 MB file limit). To run the notebooks or retrain models, extract it into `data/creditcard.csv`:
+```bash
+# PowerShell (Windows)
+Expand-Archive -Path data/creditcard.zip -DestinationPath data/ -Force
+
+# macOS / Linux
+unzip data/creditcard.zip -d data/
+```
+
 > **IMPORTANT**: The FastAPI backend must be running before starting or using the Streamlit dashboard.
 
 ### Terminal 1: Start the FastAPI Backend
